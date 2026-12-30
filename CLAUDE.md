@@ -1,6 +1,6 @@
 # KokkaReaperMCP
 
-Kokka Corporation fork of `bonfire-systems/reaper-mcp`. CONTRIBUTING.md describes how the
+Kokka & Company fork of `bonfire-systems/reaper-mcp`. CONTRIBUTING.md describes how the
 code is organised and tested; follow it.
 
 ## Remotes and branches

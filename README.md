@@ -1,6 +1,6 @@
 # REAPER MCP Server
 
-> **KokkaReaperMCP** is the Kokka Corporation fork of
+> **KokkaReaperMCP** is the Kokka & Company fork of
 > [bonfire-systems/reaper-mcp](https://github.com/bonfire-systems/reaper-mcp).
 > We add features here and send general fixes back upstream. The package,
 > module and command names are unchanged.
