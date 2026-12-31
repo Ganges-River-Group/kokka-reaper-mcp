@@ -27,6 +27,26 @@ cd reaper-mcp
 pip install -e .
 ```
 
+## Downloading reference audio for `type_beats`
+
+The artist manifests in `type_beats` include each artist's ranked top ten
+tracks. Install the optional extractor dependency (FFmpeg must also be on
+`PATH`), then use the downloader:
+
+```bash
+cd ReaperMCP_by_koza
+uv sync --extra youtube
+uv run python scripts/download_type_beat_audio.py --artist "Lil Peep" --dry-run
+uv run python scripts/download_type_beat_audio.py
+```
+
+The downloader searches each listed track independently, only accepts
+high-confidence official-audio/Topic uploads, and rejects results labelled as
+music videos, live performances, visualizers, or other non-audio uploads. It
+saves MP3s into each artist's own folder, uses a per-folder download archive to
+avoid duplicate downloads, retries temporary network failures, and backs off on
+rate limits. Download only media you own or are authorized to save.
+
 ## Setting Up REAPER
 
 The server communicates with REAPER via [python-reapy](https://github.com/RomeoDespres/reapy), which requires REAPER's distant API to be enabled.

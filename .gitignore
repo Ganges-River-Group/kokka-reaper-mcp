@@ -41,3 +41,4 @@ Thumbs.db
 
 # Per-artist type beat workspace (local only)
 /type_beats/
+.aider*
