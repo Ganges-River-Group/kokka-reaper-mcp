@@ -5,7 +5,7 @@ code is organised and tested; follow it.
 
 ## Remotes and branches
 
-- `origin` = `Kokka-Company/KokkaReaperMCP` (ours). `upstream` = `bonfire-systems/reaper-mcp`
+- `origin` = `Ganges-River-Group/KokkaReaperMCP` (ours). `upstream` = `bonfire-systems/reaper-mcp`
   (fetch only; its push URL is `no-push`).
 - One branch per change: `feat/<name>` or `fix/<name>`, merged into `origin/main` by PR.
 - Sync upstream: `git fetch upstream && git merge upstream/main`.
